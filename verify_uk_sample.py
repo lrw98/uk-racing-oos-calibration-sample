@@ -4,7 +4,7 @@
 Usage:
   python3 verify_uk_sample.py
   # Or pass a local copy / URL:
-  python3 verify_uk_sample.py https://trackquant.co.uk/samples/uk_60d_oos_sample.csv
+  python3 verify_uk_sample.py https://pacequant.com/uk/samples/uk_60d_oos_sample.csv
 """
 
 from __future__ import annotations
@@ -13,7 +13,7 @@ import sys
 import numpy as np
 import pandas as pd
 
-DEFAULT_URL = "https://trackquant.co.uk/samples/uk_60d_oos_sample.csv"
+DEFAULT_URL = "https://pacequant.com/uk/samples/uk_60d_oos_sample.csv"
 
 
 def main() -> None:

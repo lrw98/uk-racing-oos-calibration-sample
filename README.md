@@ -13,7 +13,7 @@ Or load the 60-day OOS CSV (`1.4 MB`, zero login) directly in Python / pandas:
 ```python
 import pandas as pd
 
-df = pd.read_csv("https://trackquant.co.uk/samples/uk_60d_oos_sample.csv")
+df = pd.read_csv("https://pacequant.com/uk/samples/uk_60d_oos_sample.csv")
 print(df[["race_date", "course", "horse_name", "p_ens", "fair_odds", "won"]].head())
 ```
 
@@ -51,9 +51,10 @@ print(df[["race_date", "course", "horse_name", "p_ens", "fair_odds", "won"]].hea
 *(Combining our odds-free baseline with closing market prices improves out-of-sample Race LogLoss from `1.72884` to **`1.72523`** (`Δ = -0.00361` overall). Join `(race_date, course, horse_name)` directly against your own public exchange archive to verify independently.)*
 
 ## Live Pre-Race Daily CSV & JSON API
-- **Daily Pre-Race CSV & Self-Serve API Keys**: [https://trackquant.co.uk/developers](https://trackquant.co.uk/developers)
-- **Free 90-Course Empirical Draw & Going Tables**: [https://trackquant.co.uk/courses](https://trackquant.co.uk/courses)
-- **Full 10,073-Race Walk-Forward Benchmark**: [https://trackquant.co.uk/history](https://trackquant.co.uk/history)
+- **Daily Pre-Race CSV & Self-Serve API Keys**: [https://pacequant.com/uk/developers](https://pacequant.com/uk/developers)
+- **Free 90-Course Empirical Draw & Going Tables**: [https://pacequant.com/uk/courses](https://pacequant.com/uk/courses)
+- **Full 10,073-Race Walk-Forward Benchmark**: [https://pacequant.com/uk/history](https://pacequant.com/uk/history)
+- **Public Live Level-Stakes ROI & CLV Scoreboard (SHA-256 Sealed)**: [https://pacequant.com/uk/scoreboard](https://pacequant.com/uk/scoreboard) · [SHA-256 Proof Vault](https://pacequant.com/uk/proof)
 
 ---
 *18+ Independent sports data and quantitative statistical research software only — not a bookmaker and not wagering advice. UK BeGambleAware: `0808 8020 133` | Ireland GamblingCare.ie: `1800 936 725`.*
