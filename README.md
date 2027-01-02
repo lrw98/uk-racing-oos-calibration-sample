@@ -58,3 +58,15 @@ print(df[["race_date", "course", "horse_name", "p_ens", "fair_odds", "won"]].hea
 
 ---
 *18+ Independent sports data and quantitative statistical research software only — not a bookmaker and not wagering advice. UK BeGambleAware: `0808 8020 133` | Ireland GamblingCare.ie: `1800 936 725`.*
+
+---
+
+## Live Remote HTTP MCP, OpenAPI 3.1 & Pre-Race Calibrated CSV / Fair-Odds API
+
+Connect Claude, Cursor, Python scripts, or quantitative research agents directly to the live **PaceQuant UK & Ireland** probability & Fair-Odds engine:
+
+- **Developer & Pro API Portal (`£79` Developer · `£149` Creator · `£239` Agent Team Pro — 100% one-time 30d passes, zero auto-renew)**: [https://pacequant.com/uk/developers](https://pacequant.com/uk/developers)
+- **Global Multi-Market API (`$0` Sandbox · `US$99` Developer 100K · `US$299` Agent Team Pro 300K)**: [https://pacequant.com/developers](https://pacequant.com/developers)
+- **Remote Streamable-HTTP MCP Server** (keyless `get_scoreboard_benchmark` & `get_free_showcase_race`; Bearer `get_live_fair_odds`): `POST https://pacequant.com/uk/api/mcp`
+- **OpenAPI 3.1 Schema**: [https://pacequant.com/uk/api/v1/openapi.json](https://pacequant.com/uk/api/v1/openapi.json)
+- **Public SHA-256 Flat-Stake & CLV Scoreboard**: [https://pacequant.com/uk/scoreboard](https://pacequant.com/uk/scoreboard)
