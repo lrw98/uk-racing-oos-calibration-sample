@@ -70,3 +70,5 @@ Connect Claude, Cursor, Python scripts, or quantitative research agents directly
 - **Remote Streamable-HTTP MCP Server** (keyless `get_scoreboard_benchmark` & `get_free_showcase_race`; Bearer `get_live_fair_odds`): `POST https://pacequant.com/uk/api/mcp`
 - **OpenAPI 3.1 Schema**: [https://pacequant.com/uk/api/v1/openapi.json](https://pacequant.com/uk/api/v1/openapi.json)
 - **Public SHA-256 Flat-Stake & CLV Scoreboard**: [https://pacequant.com/uk/scoreboard](https://pacequant.com/uk/scoreboard)
+- **Official MCP Registry**: [`io.github.lrw98/pacequant-uk-racing-mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=pacequant-uk-racing-mcp)
+- **Verified Maintainer Listing (`mcptry.com`)**: [https://mcptry.com/servers/io.github.lrw98/pacequant-uk-racing-mcp](https://mcptry.com/servers/io.github.lrw98/pacequant-uk-racing-mcp)
